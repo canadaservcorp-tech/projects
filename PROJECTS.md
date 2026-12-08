@@ -17,6 +17,19 @@
 | career-agent | `C:\Users\hisha\OneDrive\سطح المكتب\hisham\devin\career-agent` | canadaservcorp-tech/career-agent | CLAUDE.md + AGENTS.md | Scan emplois QC, scoring, lettres, site CV + agent chat Railway | Actif — scan 7h05 quotidien |
 | outils-ventes | `C:\Users\hisha\outils-ventes` | canadaservcorp-tech/outils-ventes | CLAUDE.md + AGENTS.md | Prospection Entretien Laval / Chiffons ÉCO | Actif |
 | hicham-cv (site) | `…\career-agent\site` | canadaservcorp-tech/hicham-cv | dans career-agent | Site CV machine-readable GitHub Pages | Live |
+| documents (bibliothèque) | `…\devin\documents` | canadaservcorp-tech/documents (**PRIVÉ**) | — | Fichiers générés : PDF, Excel, Word, études, dossiers | Actif |
+| projects (ce registre) | `…\devin\projects` | canadaservcorp-tech/projects | — | Registre central lu par tous les agents | Actif |
+
+## Fichiers générés (PDF, Excel, Word, études, dossiers)
+
+- **Convention** : tout agent qui produit un fichier partageable le dépose dans
+  `devin\documents\<type>\` (`pdf/`, `excel/`, `word/`, `etudes/`), commit +
+  push. Repo **privé** — données de contact, soumissions, études OK.
+- **Jamais** de données privées dans les repos publics (career-agent,
+  outils-ventes, hicham-cv, projects).
+- Fichiers restant locaux : `outils-ventes\carrosseries\*.xlsx`,
+  `career-agent\output\applications\` (brouillons lettres), scans `output/`.
+- Chaque ajout important → noter ici ou commit message suffit (git log = historique).
 
 ## Données collectées — où lire chaque dataset
 
