@@ -18,6 +18,19 @@
 | outils-ventes | `C:\Users\hisha\outils-ventes` | canadaservcorp-tech/outils-ventes | CLAUDE.md + AGENTS.md | Prospection Entretien Laval / Chiffons ÉCO | Actif |
 | hicham-cv (site) | `…\career-agent\site` | canadaservcorp-tech/hicham-cv | dans career-agent | Site CV machine-readable GitHub Pages | Live |
 
+## Données collectées — où lire chaque dataset
+
+| Données | Local (agents sur la machine) | Cloud (via GitHub) |
+|---|---|---|
+| Emplois scannés (345+) | `career-agent\data\jobs.db` — `python -c "import sqlite3; ..."` ou sqlite3 CLI | `canadaservcorp-tech/career-agent` → `export/jobs.json` |
+| Santé des sources / derniers scans | `career-agent\output\scan-*.md`, `data/jobs.db` table `runs` | `…/career-agent` → `export/runs.json`, `export/latest-scan.md` |
+| Profil de Hicham (règles, arguments) | `career-agent\profile\profile.yaml` | `…/career-agent` → `profile/profile.yaml` |
+| Listes prospection + logs envois | `outils-ventes\listes\`, `sent*.log` | `canadaservcorp-tech/outils-ventes` |
+| Secrets (jamais en git) | `outils-ventes\.env`, `career-agent\chatbot\.env` | — local seulement |
+
+L'export `export/` est régénéré et poussé chaque matin par `run-scan.bat`
+(7h05) — les agents cloud lisent toujours la version de la veille au plus tard.
+
 ## Chaîne de commande
 
 **Devin = orchestrateur + données centrales · Claude = exécuteur.** Voir les
