@@ -11,6 +11,9 @@
 > 3. **Le transport de synchro = git.** Tout projet actif doit avoir un repo
 >    GitHub et des règles (`CLAUDE.md` pour Claude, `AGENTS.md` pour Devin).
 >    On push à la fin du travail, on pull/log au début.
+> 4. **Jamais de doublon** : si un agent a fait ou commencé la tâche, vérifier
+>    son travail (git log/status, `HANDOFF.md`, artefacts) et continuer — pas
+>    repartir de zéro. Arrêt en pleine tâche → commit `WIP:` ou `HANDOFF.md`.
 
 | Projet | Chemin local | Repo GitHub | Règles | Rôle | Statut |
 |---|---|---|---|---|---|
