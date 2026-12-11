@@ -21,6 +21,7 @@
 | outils-ventes | `C:\Users\hisha\outils-ventes` | canadaservcorp-tech/outils-ventes | CLAUDE.md + AGENTS.md | Prospection Entretien Laval / Chiffons ÉCO | Actif |
 | hicham-cv (site) | `…\career-agent\site` | canadaservcorp-tech/hicham-cv | dans career-agent | Site CV machine-readable GitHub Pages | Live |
 | documents (bibliothèque) | `…\devin\documents` | canadaservcorp-tech/documents (**PRIVÉ**) | — | Fichiers générés : PDF, Excel, Word, études, dossiers | Actif |
+| rajahammoud (site client CCL) | `C:\Users\hisha\rajahammoud` | canadaservcorp-tech/rajahammoud | README.md | Nouveau site de Dr Raja Hammoud (209 œuvres, FR/EN). Domaine + courriel artiste@ chez IONOS (garder MX/SPF/DKIM) | Aperçu GitHub Pages ; domaine pas encore relié (attend OK DNS) |
 | projects (ce registre) | `…\devin\projects` | canadaservcorp-tech/projects | — | Registre central lu par tous les agents | Actif |
 
 ## Fichiers générés (PDF, Excel, Word, études, dossiers)
