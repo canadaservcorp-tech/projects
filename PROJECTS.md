@@ -22,7 +22,7 @@
 | hicham-cv (site) | `…\career-agent\site` | canadaservcorp-tech/hicham-cv | dans career-agent | Site CV machine-readable GitHub Pages | Live |
 | documents (bibliothèque) | `…\devin\documents` | canadaservcorp-tech/documents (**PRIVÉ**) | — | Fichiers générés : PDF, Excel, Word, études, dossiers | Actif |
 | rajahammoud (site client CCL) | `C:\Users\hisha\rajahammoud` | canadaservcorp-tech/rajahammoud | README.md | Nouveau site de Dr Raja Hammoud (209 œuvres, FR/EN). Domaine + courriel artiste@ chez IONOS (garder MX/SPF/DKIM) | Live sur rajahammoud.com (GitHub Pages, DNS IONOS @/www → 185.199.108.153 le 2026-12-10) |
-| sadaaalarz (journal arabe) | `…\devin\sadaaalarz` | canadaservcorp-tech/sadaaalarz | CLAUDE.md + AGENTS.md | Journal en ligne arabe RTL non-partisan/laïque (politique, société, activités, Libanais au Canada, Liban). Statique — articles MD dans `articles/`, `python build.py` → `docs/` | Site publié sur GitHub Pages — en attente DNS IONOS @/www (2026-12-13) |
+| sadaaalarz (journal arabe) | `…\devin\sadaaalarz` | canadaservcorp-tech/sadaaalarz | CLAUDE.md + AGENTS.md | Journal en ligne arabe RTL non-partisan/laïque (politique, société, activités, Libanais au Canada, Liban). Statique — articles MD dans `articles/`, `python build.py` → `docs/` | Live  — DNS IONOS @ A→185.199.108.153 + www CNAME→GitHub Pages  (2026-12-13)。 sadaalarz.com（a  2 ） |
 | projects (ce registre) | `…\devin\projects` | canadaservcorp-tech/projects | — | Registre central lu par tous les agents | Actif |
 
 ## Fichiers générés (PDF, Excel, Word, études, dossiers)
