@@ -16,8 +16,8 @@
 | `canadaservcorp-tech/career-agent` | PRIVATE | `CLAUDE.md` + `AGENTS.md` | `…\devin\career-agent` | Scan emplois QC (GitHub Actions 7h05 + secours PC 9h05), scoring, lettres, auto-candidature, agent chat Railway (`candidate-agent`) | Actif |
 | `canadaservcorp-tech/outils-ventes` | PRIVATE | `CLAUDE.md` + `AGENTS.md` | `C:\Users\hisha\outils-ventes` | Prospection Entretien Laval / Atelier Sur Mesure, envois, suivi courriel | Actif |
 | `canadaservcorp-tech/sadaaalarz` | PUBLIC | `CLAUDE.md` + `AGENTS.md` | `…\devin\sadaaalarz` | Journal trilingue ar/fr/en (`sadaalarz.com`, GitHub Pages, édition auto 6 h GitHub Actions + Al-Matraqa) | Live / Actif |
-| `canadaservcorp-tech/documents` | PRIVATE | à ajouter | `…\devin\documents` | Bibliothèque privée des fichiers générés (`pdf/`, `excel/`, `word/`, `etudes/`, `apercus/`) | Actif |
-| `canadaservcorp-tech/entretien-laval-comptabilite` | PRIVATE | à ajouter | — | Comptabilité Entretien Laval / Atelier Sur Mesure | Actif |
+| `canadaservcorp-tech/documents` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #1) | `…\devin\documents` | Bibliothèque privée des fichiers générés (`pdf/`, `excel/`, `word/`, `etudes/`, `apercus/`) | Actif |
+| `canadaservcorp-tech/entretien-laval-comptabilite` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #1) | — | Comptabilité Entretien Laval / Atelier Sur Mesure | Actif |
 
 ---
 
@@ -25,22 +25,22 @@
 
 | Repo GitHub | Visibilité | Règles | Rôle & hébergement | Statut |
 |---|---|---|---|---|
-| `canadaservcorp-tech/studio-sur-mesure-` | PRIVATE | à ajouter | Atelier Sur Mesure (agence web bilingue + moteur B2A/MCP, Railway) | Live |
-| `canadaservcorp-tech/entretien-laval` | PUBLIC | à ajouter | Entretien Laval / Chiffons ÉCO (`entretienlaval.ca`, Netlify) | Live |
-| `canadaservcorp-tech/bouclier-radon` | PRIVATE | à ajouter | Bouclier Radon (`bouclier-radon.com`, DNS GoDaddy) | Live |
-| `canadaservcorp-tech/trouvepro` | PRIVATE | à ajouter | TrouvePro (plateforme QC entrepreneurs RBQ + rencontres, Railway/Supabase) | Live |
-| `canadaservcorp-tech/yalla-nsafer` | PUBLIC | à ajouter | Yalla Nsafer (conciergerie emploi/études/médical/immigration MENA + Tajamo3, Railway/Supabase) | Live |
-| `canadaservcorp-tech/Le-Gerondif` | PRIVATE | à ajouter | Le Gérondif (construction, RBQ, inspection T.P.) | Live / Actif |
-| `canadaservcorp-tech/formation` | PUBLIC | à ajouter | Site public formateur (protégé par mot de passe, `canadaservcorp-tech.github.io/formation/`) | Live |
-| `canadaservcorp-tech/formation-ancrage` | PUBLIC | à ajouter | Site formateur ancrage ouvert/noindex pour RBQ (`canadaservcorp-tech.github.io/formation-ancrage/`) | Live |
-| `canadaservcorp-tech/hicham-cv` | PUBLIC | dans `career-agent` | Site CV machine-readable (`canadaservcorp-tech.github.io/hicham-cv/`, GitHub Pages) | Live |
-| `canadaservcorp-tech/rajahammoud` | PUBLIC | `README.md` | Site Dr Raja Hammoud (`rajahammoud.com`, GitHub Pages, DNS IONOS — garder MX/SPF/DKIM) | Live |
-| `canadaservcorp-tech/anchors-book-` | PUBLIC | à ajouter | Site compagnon du livre *Anchor Bolt Field Guide* | Live |
-| `canadaservcorp-tech/agrivision` | PUBLIC | à ajouter | AgriVision (`theagrivision.com`) | Live |
-| `canadaservcorp-tech/visioncore` | PRIVATE | à ajouter | VisionCore (`www.vision-core.ca`, Railway) | Live |
-| `canadaservcorp-tech/temps-sauv---Time-Saver` | PRIVATE | à ajouter | Temps Sauvé / Time Saver (Railway) | Live |
-| `canadaservcorp-tech/ccl` | PUBLIC | à ajouter | Site Centre culturel libanais (CCL) | Live |
-| `canadaservcorp-tech/ccl-documents` | PRIVATE | à ajouter | Documents privés CCL | Actif |
+| `canadaservcorp-tech/studio-sur-mesure-` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #85) | Atelier Sur Mesure (agence web bilingue + moteur B2A/MCP, Railway) | Live |
+| `canadaservcorp-tech/entretien-laval` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #56) | Entretien Laval / Chiffons ÉCO (`entretienlaval.ca`, Netlify) | Live |
+| `canadaservcorp-tech/bouclier-radon` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #26) | Bouclier Radon (`bouclier-radon.com`, DNS GoDaddy) | Live |
+| `canadaservcorp-tech/trouvepro` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #108) | TrouvePro (plateforme QC entrepreneurs RBQ + rencontres, Railway/Supabase) | Live |
+| `canadaservcorp-tech/yalla-nsafer` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #174) | Yalla Nsafer (conciergerie emploi/études/médical/immigration MENA + Tajamo3, Railway/Supabase) | Live |
+| `canadaservcorp-tech/Le-Gerondif` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #20) | Le Gérondif (construction, RBQ, inspection T.P.) | Live / Actif |
+| `canadaservcorp-tech/formation` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site public formateur (protégé par mot de passe, `canadaservcorp-tech.github.io/formation/`) | Live |
+| `canadaservcorp-tech/formation-ancrage` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site formateur ancrage ouvert/noindex pour RBQ (`canadaservcorp-tech.github.io/formation-ancrage/`) | Live |
+| `canadaservcorp-tech/hicham-cv` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site CV machine-readable (`canadaservcorp-tech.github.io/hicham-cv/`, GitHub Pages) | Live |
+| `canadaservcorp-tech/rajahammoud` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site Dr Raja Hammoud (`rajahammoud.com`, GitHub Pages, DNS IONOS — garder MX/SPF/DKIM) | Live |
+| `canadaservcorp-tech/anchors-book-` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #13) | Site compagnon du livre *Anchor Bolt Field Guide* | Live |
+| `canadaservcorp-tech/agrivision` | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #9) | AgriVision (`theagrivision.com`) | Live |
+| `canadaservcorp-tech/visioncore` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #4) | VisionCore (`www.vision-core.ca`, Railway) | Live |
+| `canadaservcorp-tech/temps-sauv---Time-Saver` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #5) | Temps Sauvé / Time Saver (Railway) | Live |
+| `canadaservcorp-tech/ccl` | PUBLIC | repo vide (0 commit) | Site Centre culturel libanais (CCL) — dépôt vide | En attente |
+| `canadaservcorp-tech/ccl-documents` | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #1) | Documents privés CCL | Actif |
 
 ---
 
