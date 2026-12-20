@@ -9,7 +9,7 @@ Every **Claude Code** agent and **Devin** session working on any `canadaservcorp
 
 ## 2. Session Start & End Protocol
 - **Start**: `git pull --ff-only`, read `PROJECTS.md` (in `canadaservcorp-tech/projects`) and the repo's `CLAUDE.md` / `AGENTS.md`, then check `git status` and `git log --oneline -10` + `HANDOFF.md` (if present). Never duplicate work another agent already started or finished.
-- **End**: commit clean, focused changes, push your branch, and update `PROJECTS.md` whenever a repo is created, archived, moved, or changes hosting/status. If stopping mid-task, leave a short `HANDOFF.md` or `WIP:` commit.
+- **End**: commit clean, focused changes, push your branch, and update `PROJECTS.md`, `README.md`, and `library/<repo>.md` in `canadaservcorp-tech/projects` whenever a repo is created, archived, moved, or changes hosting/status. If stopping mid-task, leave a short `HANDOFF.md` or `WIP:` commit.
 
 ## 3. Repository Structure & Hygiene
 Every active repository MUST have:
