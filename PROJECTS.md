@@ -25,7 +25,7 @@
 
 | Repo GitHub | Visibilité | Règles | Rôle & hébergement | Statut |
 |---|---|---|---|---|
-| [`canadaservcorp-tech/studio-sur-mesure-`](library/studio-sur-mesure-.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #85) | Atelier Sur Mesure (agence web bilingue + moteur B2A/MCP, Railway) | Live |
+| [`canadaservcorp-tech/studio-sur-mesure-`](library/studio-sur-mesure-.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #85) | Atelier Sur Mesure (agence web bilingue + moteur B2A/MCP, Railway). Aperçus clients dans `public/apercu/<nom>/` — ex. **Plongée Apnée Atmosphère** (école PADI, fait par Devin 2026-10-29 : `apercu/plongee-apnee-atmosphere/` FR + `en.html` + démo admin `gestion.html`/`tableau.html` ; prix/dates = exemples ; rencontre client 2026-12-21). Claude : accès admin + push vérifiés 2026-12-20 | Live |
 | [`canadaservcorp-tech/entretien-laval`](library/entretien-laval.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #56) | Entretien Laval / Chiffons ÉCO (`entretienlaval.ca`, Netlify) | Live |
 | [`canadaservcorp-tech/bouclier-radon`](library/bouclier-radon.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #26) | Bouclier Radon (`bouclier-radon.com`, DNS GoDaddy) | Live |
 | [`canadaservcorp-tech/trouvepro`](library/trouvepro.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #108) | TrouvePro (plateforme QC entrepreneurs RBQ + rencontres, Railway/Supabase) | Live |
