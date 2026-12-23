@@ -35,7 +35,7 @@
 | [`canadaservcorp-tech/formation-ancrage`](library/formation-ancrage.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site formateur ancrage ouvert/noindex pour RBQ (`canadaservcorp-tech.github.io/formation-ancrage/`) | Live |
 | [`canadaservcorp-tech/hicham-cv`](library/hicham-cv.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site CV machine-readable (`canadaservcorp-tech.github.io/hicham-cv/`, GitHub Pages) | Live |
 | [`canadaservcorp-tech/rajahammoud`](library/rajahammoud.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #1) | Site Dr Raja Hammoud (`rajahammoud.com`, GitHub Pages, DNS IONOS — garder MX/SPF/DKIM) | Live |
-| `canadaservcorp-tech/raja-atelier` | PRIVATE | `CLAUDE.md` + `AGENTS.md` + `HANDOFF.md` | Atelier de Raja : espace privé (photos à approuver, factures, zips) | Construit, démo locale, pas en ligne |
+| `canadaservcorp-tech/raja-atelier` | PRIVATE | `CLAUDE.md` + `AGENTS.md` + `HANDOFF.md` | Atelier de Raja : espace privé (photos à approuver, factures, zips) | Live (`raja-atelier-production.up.railway.app`), à essayer par Hicham |
 | [`canadaservcorp-tech/anchors-book-`](library/anchors-book-.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #13) | Site compagnon du livre *Anchor Bolt Field Guide* | Live |
 | [`canadaservcorp-tech/agrivision`](library/agrivision.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` (PR #9) | AgriVision (`theagrivision.com`) | Live |
 | [`canadaservcorp-tech/visioncore`](library/visioncore.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #4) | VisionCore (`www.vision-core.ca`, Railway) | Live |
