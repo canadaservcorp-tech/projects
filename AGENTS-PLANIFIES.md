@@ -35,4 +35,4 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 
 ## Proposé, à décider avec Devin
 
-- Déplacer « Agents du matin 8h » sur GitHub Actions : le PC doit être allumé pour qu'il tourne. Demande de mettre les clés de courriel dans les secrets GitHub.
+- Déplacer « Agents du matin 8h » sur GitHub Actions : le PC doit être allumé pour qu'il tourne. Demande de mettre les clés de courriel dans les secrets GitHub. **Prêt, éteint, attend la réponse de Devin (2026-12-24)** : https://github.com/canadaservcorp-tech/outils-ventes/pull/3
