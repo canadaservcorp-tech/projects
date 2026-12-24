@@ -37,14 +37,14 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 
 « Agents du matin 8h » tourne sur GitHub depuis le 2026-12-24 ; la tâche Windows du même nom est désactivée, ne pas la réactiver.
 
-Tout est préparé et éteint ; le PC fait encore ces travaux. Accord de Devin à avoir avant de fusionner dans `sadaaalarz` et `career-agent`.
+Accord de Devin transmis par Hicham le 2026-12-24 ; les quatre PR sont fusionnées.
 
-| Agent | Préparé dans | Pour l'allumer |
+| Agent | État | Où |
 |---|---|---|
-| Al-Matraqa | [sadaaalarz PR 4](https://github.com/canadaservcorp-tech/sadaaalarz/pull/4) | Clé Gmail dans `sadaaalarz`, variable `MATRAQA_NUAGE` |
-| Page emplois du journal | même PR | Clé de lecture de `career-agent`, variable `EMPLOIS_NUAGE` |
-| Infolettre du dimanche | [outils-ventes PR 4](https://github.com/canadaservcorp-tech/outils-ventes/pull/4), après celle du journal | Variable `INFOLETTRE_NUAGE`, aucune clé |
-| Tableau de bord de l'agent CV | [career-agent PR 7](https://github.com/canadaservcorp-tech/career-agent/pull/7) + tâche Claude dans le nuage (éteinte) | Activer la tâche, désactiver celle de l'app |
-| Bourse, exercice | [trade-market PR 17](https://github.com/canadaservcorp-tech/trade-market/pull/17) | État du PC sur la branche `micro-etat`, variable `MICRO_NUAGE`, aucune clé |
+| Infolettre du dimanche | **Sur GitHub** ; tâche Windows désactivée | `outils-ventes`, `infolettre.yml`, variable `INFOLETTRE_NUAGE` |
+| Bourse, exercice | **Sur GitHub** ; tâche Windows désactivée | `trade-market`, `micro-paper.yml`, état sur la branche `micro-etat` |
+| Tableau de bord de l'agent CV | **Tâche Claude dans le nuage, 8 h 45** ; tâche de l'app désactivée | chiffres gardés par le scan de 7 h 05 sur `cloud-state` |
+| Al-Matraqa | Encore sur le PC : attend la clé Gmail | `sadaaalarz`, `matraqa.yml`, variable `MATRAQA_NUAGE` |
+| Page emplois du journal | Encore sur le PC : attend la clé `CAREER_READ_TOKEN` | `sadaaalarz`, `page-emplois.yml`, variable `EMPLOIS_NUAGE` |
 
-Toujours désactiver la tâche du PC avant d'allumer.
+Ne pas réactiver une tâche désactivée du PC. Toujours désactiver celle du PC avant d'allumer.
