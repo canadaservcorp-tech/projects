@@ -51,6 +51,6 @@ Welcome to Hicham Zein Eddine's central GitHub project library. Every repository
 | [trade-market](library/trade-market.md) | `PUBLIC` | En pause | [GitHub](https://github.com/canadaservcorp-tech/trade-market) | Personal investment / Questrade bot project. |
 | [sadaaalarz-preview](library/sadaaalarz-preview.md) | `PUBLIC` | Candidat archivage | [GitHub](https://github.com/canadaservcorp-tech/sadaaalarz-preview) | Old preview repository for Sada Al Arz, replaced by `canadaservcorp-tech/sadaaalarz`. |
 | [Anchor-Bolt-Guide-](library/Anchor-Bolt-Guide-.md) | `PRIVATE` | Candidat archivage | [GitHub](https://github.com/canadaservcorp-tech/Anchor-Bolt-Guide-) | Old book repository, replaced by `canadaservcorp-tech/anchors-book-`. |
-| [ccl-montreal](library/ccl-montreal.md) | `PRIVATE` | Candidat archivage | [GitHub](https://github.com/canadaservcorp-tech/ccl-montreal) | Old Centre Culturel Libanais repository, replaced by `ccl` and `ccl-documents`. |
+| [ccl-montreal](library/ccl-montreal.md) | `PRIVATE` | Actif | [ccl-montreal.netlify.app](https://ccl-montreal.netlify.app) | Live Centre Culturel Libanais website. Netlify publishes `main` automatically. Do not archive. |
 | [maison-benoit-labre](library/maison-benoit-labre.md) | `PUBLIC` | Candidat archivage | [GitHub](https://github.com/canadaservcorp-tech/maison-benoit-labre) | One-off project from October 2026. |
 | [lotto](library/lotto.md) | `PUBLIC` | Candidat archivage | [GitHub](https://github.com/canadaservcorp-tech/lotto) | One-off Python study from September 2026. |

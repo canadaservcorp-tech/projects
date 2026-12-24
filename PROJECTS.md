@@ -52,7 +52,7 @@
 | [`canadaservcorp-tech/trade-market`](library/trade-market.md) | PUBLIC | Projet personnel investissement / bot Questrade | En pause |
 | [`canadaservcorp-tech/sadaaalarz-preview`](library/sadaaalarz-preview.md) | PUBLIC | Ancien aperçu Sada Al Arz (remplacé par `sadaaalarz`) | Candidat archivage |
 | [`canadaservcorp-tech/Anchor-Bolt-Guide-`](library/Anchor-Bolt-Guide-.md) | PRIVATE | Ancien repo livre (remplacé par `anchors-book-`) | Candidat archivage |
-| [`canadaservcorp-tech/ccl-montreal`](library/ccl-montreal.md) | PRIVATE | Ancien repo CCL (remplacé par `ccl`) | Candidat archivage |
+| [`canadaservcorp-tech/ccl-montreal`](library/ccl-montreal.md) | PRIVATE | Site du Centre Culturel Libanais, en ligne : https://ccl-montreal.netlify.app (Netlify publie `main`) | Actif — ne pas archiver |
 | [`canadaservcorp-tech/maison-benoit-labre`](library/maison-benoit-labre.md) | PUBLIC | Ancien projet ponctuel (oct. 2026) | Candidat archivage |
 | [`canadaservcorp-tech/lotto`](library/lotto.md) | PUBLIC | Étude ponctuelle (sept. 2026) | Candidat archivage |
 
