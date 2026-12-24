@@ -33,7 +33,7 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | career-agent-alert | En pause |
 | sadaaalarz-auto-articles | Remplacé par GitHub Actions |
 
-## Encore sur le PC (Hicham veut tout sans PC, 2026-12-24)
+## Sans PC depuis le 2026-12-24 (demande de Hicham)
 
 « Agents du matin 8h » tourne sur GitHub depuis le 2026-12-24 ; la tâche Windows du même nom est désactivée, ne pas la réactiver.
 
@@ -45,6 +45,6 @@ Accord de Devin transmis par Hicham le 2026-12-24 ; les quatre PR sont fusionné
 | Bourse, exercice | **Sur GitHub** ; tâche Windows désactivée | `trade-market`, `micro-paper.yml`, état sur la branche `micro-etat` |
 | Tableau de bord de l'agent CV | **Tâche Claude dans le nuage, 8 h 45** ; tâche de l'app désactivée | chiffres gardés par le scan de 7 h 05 sur `cloud-state` |
 | Al-Matraqa | **Sur GitHub** ; tâche Windows désactivée | `sadaaalarz`, `matraqa.yml`, variable `MATRAQA_NUAGE` |
-| Page emplois du journal | Encore sur le PC : attend la clé `CAREER_READ_TOKEN` | `sadaaalarz`, `page-emplois.yml`, variable `EMPLOIS_NUAGE` |
+| Page emplois du journal | **Sur GitHub** ; retirée de `run-scan.bat` (clé `CAREER_READ_TOKEN`, expire le 2027-12-24) | `sadaaalarz`, `page-emplois.yml`, variable `EMPLOIS_NUAGE` |
 
 Ne pas réactiver une tâche désactivée du PC. Toujours désactiver celle du PC avant d'allumer.
