@@ -37,12 +37,14 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 
 « Agents du matin 8h » tourne sur GitHub depuis le 2026-12-24 ; la tâche Windows du même nom est désactivée, ne pas la réactiver.
 
-| Agent | Ce qu'il faut pour le déplacer |
-|---|---|
-| Al-Matraqa | Clé Gmail dans `sadaaalarz` ; les scripts lisent un chemin Windows |
-| Infolettre du dimanche | Clés Gmail et Resend ; la liste des abonnés est privée et `sadaaalarz` est public : la garder ailleurs |
-| Page emplois du journal | Refaite seulement par le PC : lit la base de `career-agent` |
-| Tableau de bord de l'agent CV | Tâche de l'app Claude : à refaire dans le nuage |
-| Bourse, exercice | Aucune clé ; un fichier d'automatisation dans `trade-market` |
+Tout est préparé et éteint ; le PC fait encore ces travaux. Accord de Devin à avoir avant de fusionner dans `sadaaalarz` et `career-agent`.
 
-À décider avec Devin avant de toucher à `sadaaalarz` et `career-agent`.
+| Agent | Préparé dans | Pour l'allumer |
+|---|---|---|
+| Al-Matraqa | [sadaaalarz PR 4](https://github.com/canadaservcorp-tech/sadaaalarz/pull/4) | Clé Gmail dans `sadaaalarz`, variable `MATRAQA_NUAGE` |
+| Page emplois du journal | même PR | Clé de lecture de `career-agent`, variable `EMPLOIS_NUAGE` |
+| Infolettre du dimanche | [outils-ventes PR 4](https://github.com/canadaservcorp-tech/outils-ventes/pull/4), après celle du journal | Variable `INFOLETTRE_NUAGE`, aucune clé |
+| Tableau de bord de l'agent CV | [career-agent PR 7](https://github.com/canadaservcorp-tech/career-agent/pull/7) + tâche Claude dans le nuage (éteinte) | Activer la tâche, désactiver celle de l'app |
+| Bourse, exercice | [trade-market PR 17](https://github.com/canadaservcorp-tech/trade-market/pull/17) | État du PC sur la branche `micro-etat`, variable `MICRO_NUAGE`, aucune clé |
+
+Toujours désactiver la tâche du PC avant d'allumer.
