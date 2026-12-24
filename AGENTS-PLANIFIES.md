@@ -17,11 +17,11 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | Veille | Marché de la construction | 6 h 10, chaque jour | Nuage Claude | Entreprises à vendre ou en faillite |
 | Emplois | Recherche d'emplois | 7 h 05, chaque jour | GitHub Actions (`career-agent`) | Recherche, note, lettres, courriel |
 | Emplois | Recherche d'emplois, secours | 9 h 05, chaque jour | PC (`career-agent-daily-scan`) | N'envoie que si GitHub n'a pas envoyé ; refait la page emplois du journal |
-| Emplois | Tableau de bord de l'agent CV | 7 h 58, chaque jour | App Claude (`agent-dashboard-refresh`) | Met à jour les statistiques |
+| Emplois | Tableau de bord de l'agent CV | 8 h 45, chaque jour | Tâche Claude dans le nuage | Met à jour les statistiques |
 | Journal | Édition Sada Al-Arz | vers 6 h, chaque jour | GitHub Actions (`sadaaalarz`) | Édition du jour |
 | Journal | Al-Matraqa | toutes les 15 min | PC (`sadaaalarz-matraqa-poll`) | Publie les notes reçues par courriel |
-| Journal | Infolettre | dimanche 9 h | PC (`sadaaalarz-weekly-digest`) | Résumé de la semaine aux abonnés |
-| À part | Bourse, exercice | 9 h 30, lun.-ven. | PC (`TradeMarketMicroPaper`) | Argent fictif seulement |
+| Journal | Infolettre | dimanche 9 h | GitHub Actions (`outils-ventes`) | Résumé de la semaine aux abonnés |
+| À part | Bourse, exercice | aux 30 min, lun.-ven. | GitHub Actions (`trade-market`) | Argent fictif seulement |
 
 ## En pause (ne pas réactiver sans l'OK de Hicham)
 
