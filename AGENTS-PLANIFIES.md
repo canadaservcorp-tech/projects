@@ -19,7 +19,7 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | Emplois | Recherche d'emplois, secours | 9 h 05, chaque jour | PC (`career-agent-daily-scan`) | N'envoie que si GitHub n'a pas envoyé ; refait la page emplois du journal |
 | Emplois | Tableau de bord de l'agent CV | 8 h 45, chaque jour | Tâche Claude dans le nuage | Met à jour les statistiques |
 | Journal | Édition Sada Al-Arz | vers 6 h, chaque jour | GitHub Actions (`sadaaalarz`) | Édition du jour |
-| Journal | Al-Matraqa | toutes les 15 min | PC (`sadaaalarz-matraqa-poll`) | Publie les notes reçues par courriel |
+| Journal | Al-Matraqa | toutes les 15 min | GitHub Actions (`sadaaalarz`) | Publie les notes reçues par courriel |
 | Journal | Infolettre | dimanche 9 h | GitHub Actions (`outils-ventes`) | Résumé de la semaine aux abonnés |
 | À part | Bourse, exercice | aux 30 min, lun.-ven. | GitHub Actions (`trade-market`) | Argent fictif seulement |
 
@@ -44,7 +44,7 @@ Accord de Devin transmis par Hicham le 2026-12-24 ; les quatre PR sont fusionné
 | Infolettre du dimanche | **Sur GitHub** ; tâche Windows désactivée | `outils-ventes`, `infolettre.yml`, variable `INFOLETTRE_NUAGE` |
 | Bourse, exercice | **Sur GitHub** ; tâche Windows désactivée | `trade-market`, `micro-paper.yml`, état sur la branche `micro-etat` |
 | Tableau de bord de l'agent CV | **Tâche Claude dans le nuage, 8 h 45** ; tâche de l'app désactivée | chiffres gardés par le scan de 7 h 05 sur `cloud-state` |
-| Al-Matraqa | Encore sur le PC : attend la clé Gmail | `sadaaalarz`, `matraqa.yml`, variable `MATRAQA_NUAGE` |
+| Al-Matraqa | **Sur GitHub** ; tâche Windows désactivée | `sadaaalarz`, `matraqa.yml`, variable `MATRAQA_NUAGE` |
 | Page emplois du journal | Encore sur le PC : attend la clé `CAREER_READ_TOKEN` | `sadaaalarz`, `page-emplois.yml`, variable `EMPLOIS_NUAGE` |
 
 Ne pas réactiver une tâche désactivée du PC. Toujours désactiver celle du PC avant d'allumer.
