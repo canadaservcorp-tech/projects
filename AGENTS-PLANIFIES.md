@@ -16,7 +16,7 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | Veille | Immigration | 4 h, chaque jour | Nuage Claude | Changements de règles, Canada et Québec |
 | Veille | Marché de la construction | 6 h 10, chaque jour | Nuage Claude | Entreprises à vendre ou en faillite |
 | Emplois | Recherche d'emplois | 7 h 05, chaque jour | GitHub Actions (`career-agent`) | Recherche, note, lettres, courriel |
-| Emplois | Recherche d'emplois, secours | 9 h 05, chaque jour | PC (`career-agent-daily-scan`) | N'envoie que si GitHub n'a pas envoyé ; refait la page emplois du journal |
+| Emplois | Recherche d'emplois, secours | 9 h 05, chaque jour | PC (`career-agent-daily-scan`) | N'envoie que si GitHub n'a pas envoyé |
 | Emplois | Tableau de bord de l'agent CV | 8 h 45, chaque jour | Tâche Claude dans le nuage | Met à jour les statistiques |
 | Journal | Édition Sada Al-Arz | vers 6 h, chaque jour | GitHub Actions (`sadaaalarz`) | Édition du jour |
 | Journal | Al-Matraqa | toutes les 15 min | GitHub Actions (`sadaaalarz`) | Publie les notes reçues par courriel |
