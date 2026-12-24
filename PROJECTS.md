@@ -8,13 +8,15 @@
 
 ---
 
+**Agents planifiés** (heures, rôle, en marche ou en pause) : [`AGENTS-PLANIFIES.md`](AGENTS-PLANIFIES.md) — à lire avant d'en créer un.
+
 ## 1. Projets actifs — automatisation, prospection et gestion
 
 | Repo GitHub | Visibilité | Règles | Chemin local (PC) | Rôle & hébergement | Statut |
 |---|---|---|---|---|---|
 | [`canadaservcorp-tech/projects`](library/projects.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` + `GITHUB-RULES.md` | `…\devin\projects` | Registre central + règles GitHub pour tous les agents | Actif |
 | [`canadaservcorp-tech/career-agent`](library/career-agent.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` | `…\devin\career-agent` | Scan emplois QC (GitHub Actions 7h05 + secours PC 9h05), scoring, lettres, auto-candidature, agent chat Railway (`candidate-agent`) | Actif |
-| [`canadaservcorp-tech/outils-ventes`](library/outils-ventes.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` | `C:\Users\hisha\outils-ventes` | Prospection Entretien Laval / Atelier Sur Mesure, envois, suivi courriel ; agents du matin Bouclier Radon 8 h et Atelier Sur Mesure 8 h 10 (`agent_prospection.py`, tâches Windows, résumé à Hicham seulement, depuis 2026-12-23) | Actif |
+| [`canadaservcorp-tech/outils-ventes`](library/outils-ventes.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` | `C:\Users\hisha\outils-ventes` | Prospection Entretien Laval / Atelier Sur Mesure, envois, suivi courriel ; un seul courriel du matin à 8 h (`matin/matin.py`, tâche Windows, à Hicham seulement, depuis 2026-12-24) | Actif |
 | [`canadaservcorp-tech/sadaaalarz`](library/sadaaalarz.md) | PUBLIC | `CLAUDE.md` + `AGENTS.md` | `…\devin\sadaaalarz` | Journal trilingue ar/fr/en (`sadaalarz.com`, GitHub Pages, édition auto 6 h GitHub Actions + Al-Matraqa) | Live / Actif |
 | [`canadaservcorp-tech/documents`](library/documents.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #1) | `…\devin\documents` | Bibliothèque privée des fichiers générés (`pdf/`, `excel/`, `word/`, `etudes/`, `apercus/`) | Actif |
 | [`canadaservcorp-tech/entretien-laval-comptabilite`](library/entretien-laval-comptabilite.md) | PRIVATE | `CLAUDE.md` + `AGENTS.md` (PR #1) | — | Comptabilité Entretien Laval / Atelier Sur Mesure | Actif |
