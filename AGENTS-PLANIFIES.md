@@ -8,10 +8,10 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 
 | Équipe | Agent | Heure (Montréal) | Où | Travail |
 |---|---|---|---|---|
-| Clients | **Agents du matin 8h** | 8 h, chaque jour | PC, tâche Windows (`outils-ventes/matin/matin.py`) | Un seul courriel : Bouclier Radon, Atelier Sur Mesure, Entretien Laval, appels d'offres, problèmes des autres agents |
+| Clients | **Agents du matin 8h** | 8 h, chaque jour | GitHub Actions (`outils-ventes`) | Un seul courriel : Bouclier Radon, Atelier Sur Mesure, Entretien Laval, appels d'offres, problèmes des autres agents |
 | Clients | Rapports des visites d'IA | vers 8 h 08, chaque jour | Serveur du site Atelier (Railway) | Visites et demandes venues des IA, Bouclier et Chiffons ÉCO |
 | Appels d'offres | SEAO veille quotidienne | 6 h 47, chaque jour | Nuage Claude | Chiffons et Gérondif ; remplit le classeur. Repris dans le courriel de 8 h |
-| Appels d'offres | Radon et pyrite | dans « Agents du matin 8h » | PC (`outils-ventes/radon/appels_offres.py`) | SEAO en direct, CanadaBuys, actualités |
+| Appels d'offres | Radon et pyrite | dans « Agents du matin 8h » | GitHub Actions (`outils-ventes`) | SEAO en direct, CanadaBuys, actualités |
 | Veille | Occasions radon | 4 h, chaque jour | Nuage Claude | Programmes des villes, demandes, actualités |
 | Veille | Immigration | 4 h, chaque jour | Nuage Claude | Changements de règles, Canada et Québec |
 | Veille | Marché de la construction | 6 h 10, chaque jour | Nuage Claude | Entreprises à vendre ou en faillite |
@@ -33,6 +33,16 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | career-agent-alert | En pause |
 | sadaaalarz-auto-articles | Remplacé par GitHub Actions |
 
-## Proposé, à décider avec Devin
+## Encore sur le PC (Hicham veut tout sans PC, 2026-12-24)
 
-- Déplacer « Agents du matin 8h » sur GitHub Actions : le PC doit être allumé pour qu'il tourne. Demande de mettre les clés de courriel dans les secrets GitHub. **Prêt, éteint, attend la réponse de Devin (2026-12-24)** : https://github.com/canadaservcorp-tech/outils-ventes/pull/3
+« Agents du matin 8h » tourne sur GitHub depuis le 2026-12-24 ; la tâche Windows du même nom est désactivée, ne pas la réactiver.
+
+| Agent | Ce qu'il faut pour le déplacer |
+|---|---|
+| Al-Matraqa | Clé Gmail dans `sadaaalarz` ; les scripts lisent un chemin Windows |
+| Infolettre du dimanche | Clés Gmail et Resend ; la liste des abonnés est privée et `sadaaalarz` est public : la garder ailleurs |
+| Page emplois du journal | Refaite seulement par le PC : lit la base de `career-agent` |
+| Tableau de bord de l'agent CV | Tâche de l'app Claude : à refaire dans le nuage |
+| Bourse, exercice | Aucune clé ; un fichier d'automatisation dans `trade-market` |
+
+À décider avec Devin avant de toucher à `sadaaalarz` et `career-agent`.
