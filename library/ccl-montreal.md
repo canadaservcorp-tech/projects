@@ -7,7 +7,7 @@
 | **Repository** | [`canadaservcorp-tech/ccl-montreal`](https://github.com/canadaservcorp-tech/ccl-montreal) |
 | **Visibility** | `PRIVATE` |
 | **Status** | Actif |
-| **Live URL / Target** | https://ccl-montreal.netlify.app |
+| **Live URL / Target** | https://lebaneseculturalcenter.ca (domaine et DNS chez Wix, hébergé sur Netlify) |
 | **Hosting / DNS** | Netlify, publie `main` automatiquement (vérifié le 2026-12-23) |
 | **Local PC Path** | — |
 | **Agent Rules** | Montrer un aperçu à Hicham avant de fusionner |
