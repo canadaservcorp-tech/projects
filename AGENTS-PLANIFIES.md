@@ -1,6 +1,6 @@
 # Agents planifiés de Hicham
 
-Mis à jour : 2026-12-24. **À lire avant de créer un agent** (Devin et Claude), et à mettre à jour à chaque ajout, pause ou changement d'heure.
+Mis à jour : 2026-12-27. **À lire avant de créer un agent** (Devin et Claude), et à mettre à jour à chaque ajout, pause ou changement d'heure.
 
 Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés à Hicham seulement ; chaque passage laisse une trace (journal, historique ou courriel) ; une section par entreprise.
 
@@ -12,6 +12,7 @@ Règles pour tous : aucun courriel à un client sans l'OK de Hicham ; résumés 
 | Clients | Rapports des visites d'IA | vers 8 h 08, chaque jour | Serveur du site Atelier (Railway) | Visites et demandes venues des IA, Bouclier et Chiffons ÉCO |
 | Appels d'offres | SEAO veille quotidienne | 6 h 47, chaque jour | Nuage Claude | Chiffons et Gérondif ; remplit le classeur. Repris dans le courriel de 8 h |
 | Appels d'offres | Radon et pyrite | dans « Agents du matin 8h » | GitHub Actions (`outils-ventes`) | SEAO en direct, CanadaBuys, actualités |
+| Veille | Actualités du radon (site) | vers 6 h 17 (7 h 17 l’été), chaque jour | GitHub Actions (`bouclier-radon`, `actualites.yml`) | Publie les titres du radon au Québec sur bouclier-radon.com (bande 7 jours, page 1 an) ; aucun courriel |
 | Veille | Occasions radon | 4 h, chaque jour | Nuage Claude | Programmes des villes, demandes, actualités |
 | Veille | Immigration | 4 h, chaque jour | Nuage Claude | Changements de règles, Canada et Québec |
 | Veille | Marché de la construction | 6 h 10, chaque jour | Nuage Claude | Entreprises à vendre ou en faillite |
