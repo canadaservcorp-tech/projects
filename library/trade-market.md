@@ -17,10 +17,11 @@ Personal investment bot — Questrade (code existant) + IBKR live.
 
 ## État au 2026-12-30 — bot réel en marche
 - **`micro/micro_live.py`** trade le vrai compte IBKR `U28504291` (~50 $ CA).
-- Règle : achat creux ≥5 % sous le haut 10 j ; vente +8 % / −8 % / 15 j.
-- Positions ~10 $ CA fractionnées **US** (SPY/QQQ/AAPL/MSFT/NVDA/AMD/SOFI/
-  F/PLTR) — CIRO 3200 interdit les ordres API sur titres TSX ; conversion
-  CAD→USD auto ~0,03 %. Max 3, coussin 15 $, ≤4 ordres/jour.
+- Stratégie (depuis 2026-12-30, backtestée, OK Hicham) : **rotation mensuelle
+  d'ETF US**, top 2 au momentum 3/6/12 mois, univers 14 ETF dont SGOV
+  (défensif). Rebalancement au 1er passage du mois, sinon surveillance.
+- CIRO 3200 : ordres API interdits sur titres TSX → univers 100 % US ;
+  conversion CAD→USD auto ~0,03 %. Coussin 15 $, ≤4 ordres/jour.
 - Tâche Windows `TradeMarketMicroLive` : `run_live.bat --once` toutes les
   15 min, lun-ven 9h30-16h. Journal `micro/micro_live.log`, trades
   `micro/live_trades.csv`, état `micro/live_state.json`.
