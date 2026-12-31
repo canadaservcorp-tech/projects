@@ -22,6 +22,10 @@ Personal investment bot — Questrade (code existant) + IBKR live.
 - Tâche Windows `TradeMarketMicroLive` : `run_live.bat --once` toutes les
   15 min, lun-ven 9h30-16h. Journal `micro/micro_live.log`, trades
   `micro/live_trades.csv`, état `micro/live_state.json`.
+- **Revue tous les 10 jours** : tâche `TradeMarketMicroReview` (17 h) écrit
+  `micro/reviews/revue_AAAA-MM-JJ.txt` (P&L net, frais, taux de gain, vs
+  XEQT.TO, observations). Analyse → propositions de réglages → OK de Hicham
+  requis avant tout changement de `live_config.py`.
 - Sécurité : `live_config.py` → `DRY_RUN` + `ALLOW_LIVE` (les deux requis
   pour du réel) ; kill switch = fichier `micro/KILL_SWITCH_MICRO`.
 - **TWS doit être ouvert + connecté** pendant les heures de marché (port
