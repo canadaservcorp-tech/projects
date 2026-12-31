@@ -6,17 +6,31 @@
 |---|---|
 | **Repository** | [`canadaservcorp-tech/trade-market`](https://github.com/canadaservcorp-tech/trade-market) |
 | **Visibility** | `PUBLIC` |
-| **Status** | En pause |
+| **Status** | Actif — trading réel IBKR |
 | **Live URL / Target** | https://github.com/canadaservcorp-tech/trade-market |
-| **Hosting / DNS** | Paused |
-| **Local PC Path** | — |
-| **Agent Rules** | Paused — keep as-is |
+| **Hosting / DNS** | Local PC + TWS (IBKR) |
+| **Local PC Path** | `C:\Users\hisha\trade-market` |
+| **Agent Rules** | Voir ci-dessous |
 
 ## Role
-Personal investment / Questrade bot project.
+Personal investment bot — Questrade (code existant) + IBKR live.
+
+## État au 2026-12-30 — bot réel en marche
+- **`micro/micro_live.py`** trade le vrai compte IBKR `U28504291` (~50 $ CA).
+- Règle : achat creux ≥5 % sous le haut 10 j ; vente +8 % / −8 % / 15 j.
+- Positions ~10 $ CA fractionnées TSX, max 3, coussin 15 $, ≤4 ordres/jour.
+- Tâche Windows `TradeMarketMicroLive` : `run_live.bat --once` toutes les
+  15 min, lun-ven 9h30-16h. Journal `micro/micro_live.log`, trades
+  `micro/live_trades.csv`, état `micro/live_state.json`.
+- Sécurité : `live_config.py` → `DRY_RUN` + `ALLOW_LIVE` (les deux requis
+  pour du réel) ; kill switch = fichier `micro/KILL_SWITCH_MICRO`.
+- **TWS doit être ouvert + connecté** pendant les heures de marché (port
+  7496, API activée, Read-Only DÉCOCHÉ). Reconnexion quotidienne requise.
 
 ## Key Files & Folders
-Questrade scripts
+`bot.py`/`ibkr.py`/`rotation.py` (rotation mensuelle), `micro/` (micro_paper
+= simulation, micro_live = réel), `check_ibkr.py` (test connexion lecture).
 
 ## Rules & Notes
-Paused. Never commit Questrade refresh tokens (`token.json`) — PUBLIC repo.
+Never commit Questrade refresh tokens (`token.json`) — PUBLIC repo.
+Ordres réels : jamais sans OK explicite de Hicham.

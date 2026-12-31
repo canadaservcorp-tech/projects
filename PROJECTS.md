@@ -51,7 +51,7 @@
 
 | Repo GitHub | Visibilité | Rôle | Recommandation |
 |---|---|---|---|
-| [`canadaservcorp-tech/trade-market`](library/trade-market.md) | PUBLIC | Projet personnel investissement / bot Questrade | En pause |
+| [`canadaservcorp-tech/trade-market`](library/trade-market.md) | PUBLIC | Bot IBKR réel actif depuis 2026-12-30 : `micro/micro_live.py` (compte U28504291, ~50 $ CA, positions 10 $, passe 15 min, tâche `TradeMarketMicroLive`) | Actif |
 | [`canadaservcorp-tech/sadaaalarz-preview`](library/sadaaalarz-preview.md) | PUBLIC | Ancien aperçu Sada Al Arz (remplacé par `sadaaalarz`) | Candidat archivage |
 | [`canadaservcorp-tech/Anchor-Bolt-Guide-`](library/Anchor-Bolt-Guide-.md) | PRIVATE | Ancien repo livre (remplacé par `anchors-book-`) | Candidat archivage |
 | [`canadaservcorp-tech/ccl-montreal`](library/ccl-montreal.md) | PRIVATE | Site du Centre Culturel Libanais, en ligne : https://lebaneseculturalcenter.ca (Netlify publie `main`) | Actif — ne pas archiver |
