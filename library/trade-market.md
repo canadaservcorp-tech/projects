@@ -22,6 +22,9 @@ Personal investment bot — Questrade (code existant) + IBKR live.
 - Tâche Windows `TradeMarketMicroLive` : `run_live.bat --once` toutes les
   15 min, lun-ven 9h30-16h. Journal `micro/micro_live.log`, trades
   `micro/live_trades.csv`, état `micro/live_state.json`.
+- **Courriel quotidien** : tâche `TradeMarketMicroMail` (lun-ven 16 h 45,
+  `micro/daily_mail.py` → Resend `info@entretienlaval.ca` →
+  canada.servcorp@gmail.com) : valeur totale, profit réalisé, latent, frais.
 - **Revue tous les 10 jours** : tâche `TradeMarketMicroReview` (17 h) écrit
   `micro/reviews/revue_AAAA-MM-JJ.txt` (P&L net, frais, taux de gain, vs
   XEQT.TO, observations). Analyse → propositions de réglages → OK de Hicham
